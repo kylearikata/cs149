@@ -1,0 +1,41 @@
+    1  gcc --version
+    2  sudo apt install gcc
+    3  cd ~
+    4  apt update
+    5  apt install build-essential qemu-system-misc git
+    6  sudo apt update
+    7  ubuntu config --default-user root
+    8  sudo apt update
+    9  wsl -d Ubuntu --user root
+   10  sudo apt install wsl
+   11  exit
+   12  sudo apt update
+   13  sudo apt install build-essential qemu-system-misc git wget
+   14  cd ~
+   15  mkdir cs149
+   16  cd cs149
+   17  pwd
+   18  git init
+   19  git remote add origin https://github.com/YOURUSERNAME/cs149.git
+   20  git config --global user.email "kylearikata@gmail.com"
+   21  git config --global user.name "Kyle"
+   22  mkdir WS_bonus
+   23  cd WS_bnous
+   24  cd WS_bonus
+   25  history > cmds.log
+   26  ls
+   27  cd ~
+   28  git clone git://g.csail.mit.edu/xv6-labs-2023
+   29  cd xv6-labs-2023
+   30  make qemu
+   31  sudo apt update
+   32  sudo apt install gcc-riscv64-unknown-elf binutils-riscv64-unknown-elf
+   33  riscv64-unknown-elf-gcc --version
+   34  cd ~/xv6-labs-2023
+   35  make clean
+   36  make qemu
+   37  nano user/sleep.c
+   38  nano Makefile
+   39  make qemu
+   40  ./grade-lab-util sleep
+   41  history > worksheet1.log
